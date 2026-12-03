@@ -48,5 +48,5 @@ Diseño y despliego plataformas **End-to-End** (APIs REST/WebSockets, aplicacion
 
 ## Contacto
 
-Abierto a oportunidades como **Desarrollador Full-Stack, Front End, Backend o Mobile**.  
+Abierto a oportunidades como **Desarrollador Full-Stack, Frontend, Backend o Mobile**.  
 Si deseas conocer más detalles técnicos o conversar sobre una vacante, escríbeme por [LinkedIn](https://www.linkedin.com/in/renzo-valencia-801682258/) o a `renzovalencia195@gmail.com`.
