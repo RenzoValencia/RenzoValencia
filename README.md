@@ -25,7 +25,7 @@ Diseño y despliego plataformas **End-to-End** (APIs REST/WebSockets, aplicacion
 * **Telemetría Dual (<15 s):** Integración simultánea de rastreadores vehiculares por hardware (API MiCODUS) y app móvil vía WebSockets, priorizando órdenes por cercanía (*Haversine*) con navegación nativa giro a giro en Google Maps.
 * **Ingesta ETL y BI:** Procesamiento masivo de reportes históricos en Excel, dashboards de subestaciones críticas (SED) y seguridad JWT/RBAC multi-sede.
 
-### 3. Gravity — Plataforma de Control y Analítica de Pérdidas Eléctricas
+### 3. Plataforma de Control y Analítica de Pérdidas Eléctricas
 **Stack:** `Python` · `FastAPI` · `MySQL` · `React` · `Pandas` · `NumPy` · `Scikit-Learn` · `GeoPandas`
 * **Pipelines ETL y Detección de Anomalías:** Clasificación heurística de reportes con *rollback* por lotes para auditar desbalances de energía superiores al 30% aplicando validación estacional interanual (*YoY*).
 * **Optimización Geoespacial:** Reducción del **88%** en transferencia cartográfica KMZ/GeoJSON (de 25 MB a 3 MB) mediante compresión GZip e indexación en memoria `O(1)`.
